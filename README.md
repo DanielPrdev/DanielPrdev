@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Daniel 👋
 
-<!--
-**DanielPrdev/DanielPrdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack Java. Aqui ficam os códigos que escrevo.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias
+
+![Tecnologias](https://skillicons.dev/icons?i=java,spring,html,css,js,mysql,git,github,vscode)
+
+---
+
+### 🔥 My Stats
+
+![Streak](https://streak-stats.demolab.com/?user=DanielPrdev&background=000000&border=444444&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E&disable_animations=true)
+
+---
+
+![Linguagens](https://metrics.lecoq.io/DanielPrdev?template=classic&base=0&languages=1&config.animated=false)
